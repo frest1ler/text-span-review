@@ -1,0 +1,79 @@
+{
+  "first_pass": {
+    "macro_f1": 0.8215181976575492,
+    "verticals": {
+      "Goods": {
+        "f1": 0.9108589951377634,
+        "exact": 281,
+        "predicted_price": 302,
+        "gold_price": 315
+      },
+      "Transport": {
+        "f1": 0.8987854251012146,
+        "exact": 666,
+        "predicted_price": 737,
+        "gold_price": 745
+      },
+      "Realty": {
+        "f1": 0.8173374613003096,
+        "exact": 132,
+        "predicted_price": 166,
+        "gold_price": 157
+      },
+      "Services": {
+        "f1": 0.6590909090909091,
+        "exact": 29,
+        "predicted_price": 41,
+        "gold_price": 47
+      }
+    }
+  },
+  "cascade": {
+    "macro_f1": 0.826233493497828,
+    "verticals": {
+      "Goods": {
+        "f1": 0.9146537842190016,
+        "exact": 284,
+        "predicted_price": 306,
+        "gold_price": 315
+      },
+      "Transport": {
+        "f1": 0.8987854251012146,
+        "exact": 666,
+        "predicted_price": 737,
+        "gold_price": 745
+      },
+      "Realty": {
+        "f1": 0.8173374613003096,
+        "exact": 132,
+        "predicted_price": 166,
+        "gold_price": 157
+      },
+      "Services": {
+        "f1": 0.6741573033707865,
+        "exact": 30,
+        "predicted_price": 42,
+        "gold_price": 47
+      }
+    }
+  },
+  "thresholds": {
+    "first_pass": {
+      "Goods": 0.36132401513510415,
+      "Transport": 0.2936616312577491,
+      "Realty": 0.26279214205894375,
+      "Services": 0.21668358350777245
+    },
+    "rbf": {
+      "Goods": 0.7830609587053223,
+      "Transport": 1.427758100750956,
+      "Realty": null,
+      "Services": 0.024696218076526444
+    }
+  },
+  "sizes": {
+    "train": 19876,
+    "val": 3621,
+    "test": 3349
+  }
+}
